@@ -22,7 +22,7 @@ RNF-03,RNF,Responder la búsqueda de productos en menos de 2 segundos y completa
 RNF-04,RNF,Un cajero nuevo opera el módulo de ventas tras 2 horas de capacitación.,Should,RA2,El cajero completa una venta libre y una con receta sin ayuda.
 RNF-05,RNF,"Cumplir la Ley 29459, las disposiciones de DIGEMID y la Ley 29733.",Must,RA2; Ley 29459; Ley 29733,La lista de verificación normativa no tiene ítems incumplidos.
 RNF-06,RNF,Realizar copias de seguridad diarias con restauración probada.,Must,RA2,Existe copia de cada día y la restauración de prueba recupera los datos.
-RNF-07,RNF,Disponer de un modo de contingencia que registre ventas ante caídas breves de internet y las sincronice luego.,Could,RA2,Las ventas registradas sin conexión se sincronizan sin pérdidas ni duplicados.
+RNF-07,RNF,Disponer de un modo de contingencia que registre ventas de venta libre durante cortes de internet de hasta 2 horas (valor propuesto) y las sincronice luego.,Must,RA2; SC-02,"Tras un corte simulado de 2 horas las ventas se sincronizan sin pérdidas, duplicados ni saltos de correlativo."
 RNF-08,RNF,Funcionar en navegadores actuales y con lectores de código de barras e impresoras de tickets.,Should,RA2,Las pruebas en los navegadores y dispositivos definidos no presentan fallos.
 RNF-09,RNF,Impedir la edición o eliminación de los registros de auditoría.,Should,RA2,Ningún rol consigue modificar ni borrar un registro.
 RNF-10,RNF,"Autenticar cada llamada a servicios externos, aplicar tiempos de espera y reintentos, registrar cada intercambio y no detener la venta si un servicio cae.",Must,RA2,"Con el servicio externo caído, la venta termina y el envío queda en cola."
