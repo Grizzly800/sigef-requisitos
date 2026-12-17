@@ -1,0 +1,23 @@
+﻿id,ubicacion,defecto,severidad,tratamiento
+H-01,Figura 2,SUNAT y la pasarela de pagos están unidas a «Buscar medicamento» (CU-05).,Mayor,Corregido: CU-07 y CU-08
+H-02,Figuras 1 y 2,Flechas «extend» con dirección invertida respecto de UML.,Menor,Diagramas redibujados
+H-03,Figura 9,La transición «pago rechazado» va hacia «Pendiente de pago» en vez de volver a «En registro».,Mayor,Diagrama redibujado
+H-04,Figura 7,Si el QF rechaza un ítem termina toda la venta; CU-09 indica que solo se retira el ítem.,Mayor,Diagrama redibujado
+H-05,Figura 10,Flecha «Sí» invertida en la decisión del QF y sin ruta de pago rechazado.,Mayor,Diagrama redibujado
+H-06,Figura 8,El deterioro solo se admite desde «Por vencer».,Menor,Diagrama redibujado
+H-07,"CU-02, flujo 4b","Permite confirmar un producto vencido, contra el paso 4 y RF-04.",Crítica,Corregido en RF-08 y CU-02
+H-08,Sección 2.4 y RNF-02,«No se admiten paradas» contradice una disponibilidad de 99 %.,Mayor,Restricción reescrita
+H-09,"CU-06, flujo 6a",La falta de respuesta de SUNAT se traza a RNF-07 y corresponde a RNF-10.,Menor,Referencia corregida
+H-10,CU-14,"La exportación figura como «include», pero es opcional.",Menor,Cambiada a «extend»
+H-11,Secciones 4.5 y 4.6,RNF-10 y RNF-20 sin fila ni prioridad; RNF-10 sin medida de verificación.,Mayor,"Fila, prioridad y criterio"
+H-12,"Tablas 25, 26 y 29","Requisitos de hardware, red y personas sin identificador.",Mayor,"IDs RH, RR y RPE"
+H-13,Tabla 30 (RACI),Venta y recepción no tienen responsable que rinda cuentas (A).,Menor,Gerencia asignada como A
+H-14,Tabla 24,"La API no cubre RF-01, RF-10, RF-12, RF-14 ni RF-17.",Menor,API-10 a API-14
+H-15,Tabla 23,CU-13 envía la orden al proveedor sin interfaz definida.,Menor,Interfaz IF-07
+H-16,"CU-11, flujo 4b",Umbral de diferencia de caja sin definir.,Menor,Umbral configurable en RF-14
+H-17,Índice y numeración,"Páginas del índice erradas; faltan secciones 1.1, 1.2 y 1.4 y la Tabla 16.",Menor,Documento renumerado
+H-18,"RF-15, Figuras 7 y 10",Las interacciones solo se verifican si hay receta.,Mayor,Derivado a SC-03
+H-19,RF-09 y RF-17,"RF-17 requiere consentimientos que registra RF-09, excluido de la versión 1.",Crítica,Derivado a SC-01
+H-20,RNF-07 y sección 2.5,"Se depende de la contingencia, pero su prioridad es Could.",Mayor,Derivado a SC-02
+H-21,RNF-15,Un RPO de 24 h permite perder un día de ventas y recetas retenidas.,Mayor,Derivado a SC-04
+H-22,RF-13 y RNF-09,La auditoría es Must y su inalterabilidad solo Should.,Menor,Derivado a SC-05

@@ -1,0 +1,64 @@
+﻿id,tipo,requisito,prioridad,fuente,criterio_aceptacion
+RF-01,RF,"Registrar productos con código de barras, nombre comercial, DCI, concentración, forma farmacéutica, laboratorio y categoría (venta libre, bajo receta, receta retenida).",Must,RA2,"No se guarda un producto sin DCI, concentración, forma farmacéutica ni categoría, ni con código de barras duplicado."
+RF-02,RF,"Controlar el inventario en tiempo real por lote, fecha de vencimiento y ubicación, consolidado y por sucursal.",Must,RA2,"Tras una venta o recepción, el stock por lote y sucursal se actualiza de inmediato y es consultable."
+RF-03,RF,"Generar alertas de vencimiento (90, 60 y 30 días) y de stock mínimo por sucursal.",Must,RA2,Al iniciar sesión se muestran las alertas; los productos bajo mínimo aparecen en el panel de reposición.
+RF-04,RF,Sugerir y asignar en la venta el lote de vencimiento más cercano (FEFO) y bloquear lotes vencidos.,Must,RA2,Con varios lotes se asigna el que vence primero y no está vencido; un lote vencido no puede venderse.
+RF-05,RF,"Registrar ventas por código de barras con descuentos y medios de pago, y emitir boleta o factura electrónica conforme a SUNAT.",Must,RA2; SUNAT,Toda venta pagada genera un comprobante con numeración correlativa.
+RF-06,RF,"Exigir y registrar los datos de la receta, la retención en estupefacientes y psicotrópicos, y la autorización del químico farmacéutico.",Must,RA2; Ley 29459,Un producto bajo receta no se cobra sin datos de receta y autorización; la receta retenida queda en el libro de control digital.
+RF-07,RF,Buscar por nombre comercial o principio activo y mostrar equivalentes con precio y stock.,Should,RA2,Al buscar por DCI se listan los equivalentes en menos de 2 segundos.
+RF-08,RF,Registrar la recepción de mercadería exigiendo lote y vencimiento.,Must,RA2; 5 Porqués,La recepción no se guarda si un ítem carece de lote o vencimiento; un ítem vencido se rechaza siempre y uno con menos de 90 días exige confirmación.
+RF-09,RF,Gestionar clientes con consentimiento y su historial de compras (no clínico).,Could,RA2; Ley 29733; JAD,Solo se registran clientes que autorizan el tratamiento de sus datos. Diferido a una versión posterior.
+RF-10,RF,Registrar bajas por vencimiento o deterioro con motivo y responsable.,Should,RA2,"Toda baja descuenta stock del lote y guarda motivo, responsable y fecha."
+RF-11,RF,"Generar informes regulatorios y tableros (más vendidos, márgenes, productos por vencer), exportables a Excel y PDF.",Should,RA2,Para un rango de fechas se muestra el resultado y se exporta en ambos formatos.
+RF-12,RF,"Gestionar usuarios, roles y permisos por función y sucursal.",Must,RA2,Un cajero no ve costos ni edita precios; los permisos se limitan a su sucursal.
+RF-13,RF,Mantener un registro de auditoría de las operaciones críticas.,Must,RA2,"Toda modificación de stock o precio guarda usuario, fecha, valor anterior y valor nuevo."
+RF-14,RF,Permitir arqueo y cierre de caja por sucursal.,Should,RA2,"El cierre muestra total esperado, monto contado y diferencia por medio de pago; una diferencia mayor que el umbral configurable (propuesto: S/ 10) exige justificación."
+RF-15,RF,Alertar sobre interacciones entre los medicamentos de una misma receta o venta.,Should,RA2,La alerta y su gravedad aparecen antes del cobro; una alerta grave exige autorización del químico farmacéutico.
+RF-16,RF,Generar órdenes de compra automáticas a partir del stock mínimo y la rotación.,Should,RA2,"Se propone una orden por proveedor y, al recibir, se compara lo recibido con lo pedido."
+RF-17,RF,Enviar avisos a clientes por WhatsApp o SMS con su autorización.,Could,RA2; Ley 29733,Sin autorización del cliente (Ley 29733) no se envía ningún mensaje.
+RNF-01,RNF,Autenticar con contraseñas protegidas mediante hash con sal y bloquear la cuenta tras 5 intentos fallidos consecutivos (valor propuesto).,Must,RA2,Al quinto intento fallido la cuenta queda bloqueada; no existen contraseñas en texto plano.
+RNF-02,RNF,"Disponibilidad mínima de 99 % durante el horario de atención (8:00 a 23:00, todos los días).",Should,RA2,"El monitoreo mensual registra como máximo 4,5 horas de indisponibilidad."
+RNF-03,RNF,Responder la búsqueda de productos en menos de 2 segundos y completar una venta en menos de 30 segundos.,Should,RA2,El 95 % de las operaciones medidas cumple ambos tiempos.
+RNF-04,RNF,Un cajero nuevo opera el módulo de ventas tras 2 horas de capacitación.,Should,RA2,El cajero completa una venta libre y una con receta sin ayuda.
+RNF-05,RNF,"Cumplir la Ley 29459, las disposiciones de DIGEMID y la Ley 29733.",Must,RA2; Ley 29459; Ley 29733,La lista de verificación normativa no tiene ítems incumplidos.
+RNF-06,RNF,Realizar copias de seguridad diarias con restauración probada.,Must,RA2,Existe copia de cada día y la restauración de prueba recupera los datos.
+RNF-07,RNF,Disponer de un modo de contingencia que registre ventas ante caídas breves de internet y las sincronice luego.,Could,RA2,Las ventas registradas sin conexión se sincronizan sin pérdidas ni duplicados.
+RNF-08,RNF,Funcionar en navegadores actuales y con lectores de código de barras e impresoras de tickets.,Should,RA2,Las pruebas en los navegadores y dispositivos definidos no presentan fallos.
+RNF-09,RNF,Impedir la edición o eliminación de los registros de auditoría.,Should,RA2,Ningún rol consigue modificar ni borrar un registro.
+RNF-10,RNF,"Autenticar cada llamada a servicios externos, aplicar tiempos de espera y reintentos, registrar cada intercambio y no detener la venta si un servicio cae.",Must,RA2,"Con el servicio externo caído, la venta termina y el envío queda en cola."
+RNF-11,RNF,Soportar unos 1500 clientes diarios y picos de 300 ventas por hora entre las tres sucursales (valor propuesto).,Should,RA3,La prueba de estrés mantiene los tiempos de RNF-03.
+RNF-12,RNF,Incorporar una sucursal sin cambios de diseño y crecer 50 % en volumen ampliando recursos (valor propuesto).,Could,RA3,Una cuarta sucursal se configura sin modificar código.
+RNF-13,RNF,Cifrar las comunicaciones con TLS 1.2 o superior y almacenar cifrados los datos personales y de recetas.,Must,RA3,El escaneo no detecta protocolos inferiores ni datos sensibles en claro.
+RNF-14,RNF,Cerrar la sesión tras 15 minutos de inactividad (valor propuesto) y aplicar permisos por rol y sucursal.,Should,RA3,La sesión expira y un rol no accede a funciones ajenas.
+RNF-15,RNF,Recuperarse ante fallos con RTO máximo de 4 horas y RPO máximo de 24 horas (valor propuesto).,Should,RA3,El simulacro restablece el servicio dentro del RTO y del RPO.
+RNF-16,RNF,"Mantener una arquitectura modular (ventas, inventario, recetas, compras, reportes, seguridad) con bajo acoplamiento.",Should,RA3,La revisión de arquitectura no encuentra dependencias cíclicas entre módulos.
+RNF-17,RNF,"Entregar documentación técnica y manual de usuario por rol, actualizados con cada versión.",Should,RA3,Cada rol tiene manual de la versión vigente.
+RNF-18,RNF,"Automatizar pruebas de las reglas críticas (FEFO, receta, correlativos) con cobertura mínima de 70 % (valor propuesto).",Could,RA3,El informe de cobertura alcanza el umbral.
+RNF-19,RNF,"Desplegar actualizaciones entre las 23:00 y las 8:00, con posibilidad de volver a la versión anterior.",Should,RA3,El ensayo de reversión restituye la versión previa.
+RNF-20,RNF,La interfaz web cumplirá WCAG 2.1 nivel AA.,Should,RA3; WCAG 2.1,La evaluación de los criterios aplicables al SIGEF no registra incumplimientos.
+RH-01,RH,"Equipo de caja: 4 núcleos, 8 GB de RAM, SSD de 256 GB y navegador actual; uno por caja.",Must,RA3,El inventario técnico de cada caja cumple las especificaciones.
+RH-02,RH,Lector de código de barras USB 1D y 2D; uno por caja y mostrador.,Must,RA3,Lee códigos 1D y 2D de una muestra de productos.
+RH-03,RH,Impresora térmica de 80 mm; una por caja.,Must,RA3,Imprime un ticket legible y completo.
+RH-04,RH,Terminal de pagos compatible con la pasarela contratada; uno por caja.,Must,RA3,Completa una transacción de prueba aprobada y una rechazada.
+RH-05,RH,Equipo de oficina con acceso web para la dirección técnica; uno por sucursal.,Should,RA3,El químico farmacéutico accede a recetas y auditoría desde el equipo.
+RH-06,RH,"Servidor de aplicación y base de datos (nube o dedicado) de 4 vCPU y 16 GB de RAM, uno principal y uno de respaldo.",Must,RA3,Existen ambos servidores y la conmutación de prueba funciona.
+RH-07,RH,"UPS por caja y en el servidor local, si existe.",Should,RA3,"Ante un corte, los equipos siguen encendidos el tiempo necesario para cerrar la operación."
+RR-01,RR,LAN cableada de 100 Mbps como mínimo para las cajas de cada sucursal.,Must,RA3,La medición en cada caja es igual o superior a 100 Mbps.
+RR-02,RR,"Internet de al menos 20 Mbps por sucursal, con enlace secundario o datos móviles de respaldo.",Must,RA3,Se miden 20 Mbps y la conmutación al respaldo mantiene la operación.
+RR-03,RR,"Firewall por sucursal, red de pagos segmentada y acceso al servidor solo por HTTPS o VPN.",Must,RA3,El escaneo no halla accesos directos no autorizados.
+RR-04,RR,"Copia diaria cifrada fuera del servidor principal, con restauración probada.",Must,RA3,La copia externa está cifrada y se restaura en la prueba.
+RR-05,RR,Registrar la disponibilidad y alertar las fallas al área de TI.,Should,RA3,Una caída provocada genera alerta y queda registrada.
+RP-01,RP,Todo producto bajo receta se valida por el químico farmacéutico antes del cobro.,Must,RF-06; Ley 29459,En la observación del proceso no hay cobros previos a la validación.
+RP-02,RP,"La mercadería solo se recibe contra orden de compra aprobada o guía de remisión, con lote y vencimiento por ítem.",Must,RF-08; 5 Porqués,"Cada recepción muestreada tiene documento de origen, lote y vencimiento."
+RP-03,RP,Las alertas de vencimiento y stock mínimo se revisan al inicio de cada turno.,Should,RF-03,El registro muestra una revisión por turno.
+RP-04,RP,El cierre de caja es obligatorio al terminar cada turno y administración revisa las diferencias.,Should,RF-14,No hay turnos terminados sin cierre.
+RP-05,RP,Las bajas por vencimiento o deterioro registran motivo y responsable.,Should,RF-10,Toda baja muestreada tiene ambos datos.
+RP-06,RP,Las órdenes de compra requieren aprobación de gerencia.,Must,RF-16,Ninguna orden se envía sin aprobación registrada.
+RP-07,RP,TI verifica cada semana el respaldo diario y realiza pruebas de restauración (frecuencia propuesta).,Must,RNF-06,Existe un registro semanal firmado por TI.
+RP-08,RP,Solo se contacta a clientes que otorgaron consentimiento.,Must,RF-17; Ley 29733,Todo mensaje enviado tiene un consentimiento registrado.
+RPE-01,RPE,"Cajero o vendedor: atención al público y manejo de caja; 2 horas de capacitación. Registra ventas, aplica descuentos autorizados y cierra caja.",Must,RA3,Aprueba la prueba práctica de RNF-04.
+RPE-02,RPE,"Químico farmacéutico: título y colegiatura, conocimiento normativo de DIGEMID. Valida recetas, autoriza dispensación y consulta auditoría.",Must,RA3; Ley 29459,Legajo con título y colegiatura vigente y rol asignado.
+RPE-03,RPE,"Personal de logística: gestión de inventarios y compras. Recibe mercadería, registra bajas y genera órdenes.",Must,RA3,"Completa una recepción, una baja y una orden de prueba."
+RPE-04,RPE,Gerente general: gestión del negocio y lectura de indicadores. Aprueba compras y consulta tableros.,Should,RA3,Aprueba una orden y consulta el tablero de las tres sedes.
+RPE-05,RPE,"Administración y finanzas: gestión de catálogo, comprobantes y usuarios.",Must,RA3,Crea un producto y un usuario y revisa un reporte.
+RPE-06,RPE,"Equipo de TI: administración de sistemas, redes y seguridad. Gestiona respaldos, monitoreo e integraciones.",Must,RA3,Ejecuta una restauración de prueba y atiende una alerta.
