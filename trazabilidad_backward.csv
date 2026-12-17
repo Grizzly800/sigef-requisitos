@@ -1,0 +1,57 @@
+﻿elemento_diseno,descripcion,requisitos_origen
+CU-01,Gestionar catálogo,RF-01
+CU-02,Registrar recepción,"RF-02, RF-08"
+CU-03,Consultar stock multisucursal,RF-02
+CU-04,Consultar alertas,RF-03
+CU-05,Buscar medicamento,RF-07
+CU-06,Registrar venta,"RF-04, RF-05"
+CU-07,Emitir comprobante,RF-05
+CU-08,Procesar pago POS,RF-05
+CU-09,Validar receta y dispensar,RF-06
+CU-10,Verificar interacciones,RF-15
+CU-11,Cerrar caja,RF-14
+CU-12,Registrar baja,RF-10
+CU-13,Generar órdenes de compra,RF-16
+CU-14,Generar reportes,RF-11
+CU-15,Gestionar usuarios y roles,RF-12
+CU-16,Consultar auditoría,RF-13
+CU-17,Enviar notificaciones,RF-17
+MOD-CAT,Módulo de catálogo y búsqueda,"RF-01, RF-07, RNF-03, RNF-20"
+MOD-INV,Módulo de inventario,"RF-02, RF-03, RF-04, RF-08, RF-10, RNF-12, RNF-16"
+MOD-VEN,Módulo de ventas y caja,"RF-04, RF-05, RF-14, RNF-03, RNF-04, RNF-07, RNF-08, RNF-16, RNF-18, RNF-20"
+MOD-REC,Módulo de recetas e interacciones,"RF-06, RF-15, RNF-05, RNF-16, RNF-18"
+MOD-COM,Módulo de compras,"RF-08, RF-16, RNF-16"
+MOD-REP,Módulo de reportes,"RF-11, RNF-16"
+MOD-SEG,Módulo de seguridad y auditoría,"RF-12, RF-13, RNF-01, RNF-05, RNF-09, RNF-13, RNF-14, RNF-16"
+MOD-NOT,Módulo de clientes y avisos,"RF-09, RF-17"
+MOD-INT,Capa de integración,"RF-05, RNF-10, RH-04"
+INF-SRV,Servidores de aplicación y datos,"RNF-02, RNF-11, RNF-12, RNF-19, RH-06"
+INF-SUC,Equipamiento de sucursal,"RNF-07, RNF-08, RH-01, RH-02, RH-03, RH-04, RH-05, RH-07"
+INF-RED,Red y seguridad perimetral,"RNF-13, RR-01, RR-02, RR-03"
+INF-RES,Respaldo y monitoreo,"RNF-02, RNF-06, RNF-15, RR-04, RR-05"
+DOC,Manuales y documentación,"RNF-04, RNF-17, RPE-01"
+BPMN-01,Proceso de venta y dispensación,RP-01
+BPMN-02,Proceso de reposición y compras,"RP-02, RP-06"
+BPMN-03,Proceso de vencimientos y bajas,"RP-03, RP-05"
+RACI,Roles y matriz RACI,"RP-04, RP-07, RP-08, RPE-01, RPE-02, RPE-03, RPE-04, RPE-05, RPE-06"
+IF-01,SUNAT u OSE/PSE,"RF-05, RNF-10"
+IF-02,Pasarela de pagos POS,"RF-05, RH-04, RNF-10"
+IF-03,Mensajería WhatsApp/SMS,"RF-17, RNF-10"
+IF-04,Lector de código de barras,"RF-05, RH-02, RNF-08"
+IF-05,Impresora de tickets,"RF-05, RH-03, RNF-08"
+IF-06,Base de interacciones,RF-15
+IF-07,Proveedor (orden de compra),"RF-16, RP-06"
+API-01,GET /api/productos?dci={dci},RF-07
+API-02,POST /api/ventas,"RF-04, RF-05"
+API-03,POST /api/recetas,RF-06
+API-04,POST /api/recepciones,RF-08
+API-05,GET /api/inventario/{sucursal},RF-02
+API-06,GET /api/alertas,RF-03
+API-07,POST /api/ordenes-compra,RF-16
+API-08,GET /api/reportes/ventas,RF-11
+API-09,GET /api/auditoria,RF-13
+API-10,POST /api/productos,RF-01
+API-11,POST /api/bajas,RF-10
+API-12,POST /api/usuarios,RF-12
+API-13,POST /api/cierres-caja,RF-14
+API-14,POST /api/notificaciones,RF-17

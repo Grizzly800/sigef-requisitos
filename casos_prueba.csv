@@ -1,0 +1,70 @@
+﻿id,requisito,metodo,precondicion,pasos,resultado_esperado,estado
+CP-001,RF-01,Prueba,Producto sin DCI,Completar el alta omitiendo la DCI y guardar.,Se rechaza y se señala el campo DCI.,Pendiente de ejecución
+CP-002,RF-01,Prueba,Producto ya registrado,Registrar otro producto con el mismo código de barras.,Se rechaza el duplicado.,Pendiente de ejecución
+CP-003,RF-02,Prueba,Lote L1 con 10 unidades en la sucursal 1,Vender 3 unidades y consultar el stock.,L1 muestra 7 en la sucursal 1 y el consolidado disminuye en 3.,Pendiente de ejecución
+CP-004,RF-03,Prueba,Lote que vence en 30 días; producto bajo mínimo,Iniciar sesión como logística.,Aparecen la alerta de 30 días y el producto en reposición.,Pendiente de ejecución
+CP-005,RF-04,Prueba,Lotes con vencimiento a 30 y 200 días,Agregar el producto a la venta.,Se asigna el lote de 30 días.,Pendiente de ejecución
+CP-006,RF-04,Prueba,Único lote vencido,Agregar el producto a la venta.,La venta del lote se bloquea.,Pendiente de ejecución
+CP-007,RF-05,Prueba,Caja abierta; dos productos,Cobrar y emitir boleta.,Comprobante con correlativo siguiente y stock descontado.,Pendiente de ejecución
+CP-008,RF-05,Prueba,Pasarela que rechaza,Cobrar con tarjeta.,"La venta vuelve a registro, sin comprobante ni descuento de stock.",Pendiente de ejecución
+CP-009,RF-06,Prueba,Producto de receta retenida,Intentar cobrar sin autorización.,El cobro permanece deshabilitado.,Pendiente de ejecución
+CP-010,RF-06,Prueba,Receta válida,"Registrar datos, autorizar como QF y cobrar.",La retención queda en el libro de control digital.,Pendiente de ejecución
+CP-011,RF-07,Prueba,Catálogo con 3 equivalentes,Buscar por DCI.,Lista los 3 con precio y stock en menos de 2 s.,Pendiente de ejecución
+CP-012,RF-08,Prueba,Ítem sin fecha de vencimiento,Guardar la recepción.,No se guarda y se señala el ítem.,Pendiente de ejecución
+CP-013,RF-08,Prueba,Ítem vencido,Ingresar fecha anterior a hoy.,El ítem se rechaza sin opción de confirmar.,Pendiente de ejecución
+CP-014,RF-09,Prueba,Cliente sin autorización,Intentar registrarlo (versión posterior).,No se registra. Caso diferido junto con el requisito.,Pendiente de ejecución
+CP-015,RF-10,Prueba,Lote con 5 unidades,Dar de baja 5 por deterioro.,"Stock en cero con motivo, responsable y fecha.",Pendiente de ejecución
+CP-016,RF-11,Prueba,Ventas en un rango conocido,Generar el reporte y exportar.,"Totales correctos en pantalla, Excel y PDF.",Pendiente de ejecución
+CP-017,RF-12,Prueba,Usuario cajero de sucursal 1,Intentar ver costos y la sucursal 2.,Acceso denegado en ambos casos.,Pendiente de ejecución
+CP-018,RF-13,Prueba,Precio S/ 5.00,Cambiarlo a S/ 6.00 y consultar auditoría.,"Registro con usuario, fecha y valores 5.00 y 6.00.",Pendiente de ejecución
+CP-019,RF-14,Prueba,Esperado S/ 500; contado S/ 480,Cerrar la caja.,Muestra diferencia de S/ 20 y exige justificación.,Pendiente de ejecución
+CP-020,RF-15,Prueba,Dos fármacos de venta libre con interacción grave,Agregarlos a una venta sin receta.,Alerta grave antes del cobro y exige autorización del QF.,Pendiente de ejecución
+CP-021,RF-16,Prueba,Producto bajo stock mínimo,Generar órdenes.,"Orden propuesta para su proveedor, pendiente de aprobación.",Pendiente de ejecución
+CP-022,RF-17,Prueba,Cliente sin consentimiento,Intentar enviar aviso.,No se envía.,Pendiente de ejecución
+CP-023,RF-17,Prueba,Consentimiento revocado,Enviar aviso después de revocar.,El envío se bloquea.,Pendiente de ejecución
+CP-024,RNF-01,Prueba,,Intentar 5 accesos fallidos e inspeccionar el almacenamiento de contraseñas.,Cumple CA-RNF-01,Pendiente de ejecución
+CP-025,RNF-02,Prueba,,Revisar el reporte mensual de disponibilidad.,Cumple CA-RNF-02,Pendiente de ejecución
+CP-026,RNF-03,Prueba,,Ejecutar prueba de carga y medir ambos tiempos.,Cumple CA-RNF-03,Pendiente de ejecución
+CP-027,RNF-04,Prueba,,Capacitar 2 horas a un cajero nuevo y observar dos ventas.,Cumple CA-RNF-04,Pendiente de ejecución
+CP-028,RNF-05,Inspección,,Aplicar la lista normativa junto al químico farmacéutico.,Cumple CA-RNF-05,Pendiente de ejecución
+CP-029,RNF-06,Prueba,,Revisar las copias de una semana y restaurar una.,Cumple CA-RNF-06,Pendiente de ejecución
+CP-030,RNF-07,Prueba,,"Desconectar internet 2 horas, vender y reconectar.",Cumple CA-RNF-07,Pendiente de ejecución
+CP-031,RNF-08,Prueba,,Ejecutar el flujo de venta en cada navegador y dispositivo.,Cumple CA-RNF-08,Pendiente de ejecución
+CP-032,RNF-09,Prueba,,Intentar editar y borrar registros con cada rol.,Cumple CA-RNF-09,Pendiente de ejecución
+CP-033,RNF-10,Prueba,,Simular la caída de SUNAT durante una venta.,Cumple CA-RNF-10,Pendiente de ejecución
+CP-034,RNF-11,Prueba,,Simular 300 ventas por hora.,Cumple CA-RNF-11,Pendiente de ejecución
+CP-035,RNF-12,Prueba,,Configurar una sucursal adicional de prueba.,Cumple CA-RNF-12,Pendiente de ejecución
+CP-036,RNF-13,Prueba,,Escanear protocolos e inspeccionar la base de datos.,Cumple CA-RNF-13,Pendiente de ejecución
+CP-037,RNF-14,Prueba,,Dejar una sesión inactiva 15 minutos y probar accesos ajenos.,Cumple CA-RNF-14,Pendiente de ejecución
+CP-038,RNF-15,Prueba,,Ejecutar un simulacro de falla y medir RTO y RPO.,Cumple CA-RNF-15,Pendiente de ejecución
+CP-039,RNF-16,Análisis,,Analizar las dependencias entre módulos.,Cumple CA-RNF-16,Pendiente de ejecución
+CP-040,RNF-17,Inspección,,Comparar los manuales con la versión desplegada.,Cumple CA-RNF-17,Pendiente de ejecución
+CP-041,RNF-18,Análisis,,Generar el informe de cobertura.,Cumple CA-RNF-18,Pendiente de ejecución
+CP-042,RNF-19,Prueba,,Desplegar y revertir en el entorno de pruebas.,Cumple CA-RNF-19,Pendiente de ejecución
+CP-043,RNF-20,Prueba,,Evaluar con herramienta automática y revisión manual por teclado.,Cumple CA-RNF-20,Pendiente de ejecución
+CP-044,RH-01,Inspección,,Revisar las especificaciones de cada equipo de caja.,Cumple CA-RH-01,Pendiente de ejecución
+CP-045,RH-02,Inspección,,Escanear una muestra de códigos 1D y 2D.,Cumple CA-RH-02,Pendiente de ejecución
+CP-046,RH-03,Inspección,,Imprimir un ticket de prueba.,Cumple CA-RH-03,Pendiente de ejecución
+CP-047,RH-04,Inspección,,Procesar una transacción aprobada y otra rechazada.,Cumple CA-RH-04,Pendiente de ejecución
+CP-048,RH-05,Inspección,,Acceder a recetas y auditoría desde el equipo.,Cumple CA-RH-05,Pendiente de ejecución
+CP-049,RH-06,Inspección,,Verificar recursos y conmutar al servidor de respaldo.,Cumple CA-RH-06,Pendiente de ejecución
+CP-050,RH-07,Inspección,,Cortar la energía y cronometrar la autonomía.,Cumple CA-RH-07,Pendiente de ejecución
+CP-051,RR-01,Prueba,,Medir la velocidad de la LAN en cada caja.,Cumple CA-RR-01,Pendiente de ejecución
+CP-052,RR-02,Prueba,,Medir el ancho de banda y desconectar el enlace principal.,Cumple CA-RR-02,Pendiente de ejecución
+CP-053,RR-03,Prueba,,Escanear puertos y accesos desde cada segmento.,Cumple CA-RR-03,Pendiente de ejecución
+CP-054,RR-04,Prueba,,Restaurar la copia externa.,Cumple CA-RR-04,Pendiente de ejecución
+CP-055,RR-05,Prueba,,Provocar una caída controlada.,Cumple CA-RR-05,Pendiente de ejecución
+CP-056,RP-01,Inspección,,Observar ventas con receta.,Cumple CA-RP-01,Pendiente de ejecución
+CP-057,RP-02,Inspección,,Muestrear recepciones.,Cumple CA-RP-02,Pendiente de ejecución
+CP-058,RP-03,Inspección,,Revisar el registro de turnos.,Cumple CA-RP-03,Pendiente de ejecución
+CP-059,RP-04,Inspección,,Cruzar turnos y cierres.,Cumple CA-RP-04,Pendiente de ejecución
+CP-060,RP-05,Inspección,,Muestrear bajas.,Cumple CA-RP-05,Pendiente de ejecución
+CP-061,RP-06,Inspección,,Muestrear órdenes enviadas.,Cumple CA-RP-06,Pendiente de ejecución
+CP-062,RP-07,Inspección,,Revisar el registro semanal de TI.,Cumple CA-RP-07,Pendiente de ejecución
+CP-063,RP-08,Inspección,,Cruzar mensajes con consentimientos.,Cumple CA-RP-08,Pendiente de ejecución
+CP-064,RPE-01,Demostración,,Aplicar la prueba práctica.,Cumple CA-RPE-01,Pendiente de ejecución
+CP-065,RPE-02,Demostración,,Revisar el legajo y el rol en el sistema.,Cumple CA-RPE-02,Pendiente de ejecución
+CP-066,RPE-03,Demostración,,"Ejecutar recepción, baja y orden.",Cumple CA-RPE-03,Pendiente de ejecución
+CP-067,RPE-04,Demostración,,Aprobar una orden y abrir el tablero.,Cumple CA-RPE-04,Pendiente de ejecución
+CP-068,RPE-05,Demostración,,Crear producto y usuario y abrir un reporte.,Cumple CA-RPE-05,Pendiente de ejecución
+CP-069,RPE-06,Demostración,,Restaurar una copia y atender una alerta.,Cumple CA-RPE-06,Pendiente de ejecución
