@@ -55,3 +55,8 @@ API-11,POST /api/bajas,RF-10
 API-12,POST /api/usuarios,RF-12
 API-13,POST /api/cierres-caja,RF-14
 API-14,POST /api/notificaciones,RF-17
+PRO-M1,Prototipo M1: pantalla de venta (POS),"RF-04, RF-05, RF-07"
+PRO-M2,Prototipo M2: validación de receta,"RF-06, RF-15"
+PRO-M3,Prototipo M3: ingreso de mercadería,"RF-02, RF-08"
+PRO-M4,Prototipo M4: panel de alertas,"RF-03, RF-16"
+PRO-M5,Prototipo M5: cierre de caja,RF-14
