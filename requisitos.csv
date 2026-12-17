@@ -24,7 +24,7 @@ RNF-05,RNF,"Cumplir la Ley 29459, las disposiciones de DIGEMID y la Ley 29733.",
 RNF-06,RNF,"Realizar una copia de seguridad completa diaria y copias incrementales cada hora, con restauración probada.",Must,RA2; SC-04,Existen las copias completa e incrementales y la restauración de prueba recupera los datos.
 RNF-07,RNF,Disponer de un modo de contingencia que registre ventas de venta libre durante cortes de internet de hasta 2 horas (valor propuesto) y las sincronice luego.,Must,RA2; SC-02,"Tras un corte simulado de 2 horas las ventas se sincronizan sin pérdidas, duplicados ni saltos de correlativo."
 RNF-08,RNF,Funcionar en navegadores actuales y con lectores de código de barras e impresoras de tickets.,Should,RA2,Las pruebas en los navegadores y dispositivos definidos no presentan fallos.
-RNF-09,RNF,Impedir la edición o eliminación de los registros de auditoría.,Should,RA2,Ningún rol consigue modificar ni borrar un registro.
+RNF-09,RNF,Impedir la edición o eliminación de los registros de auditoría.,Must,RA2; SC-05,Ningún rol consigue modificar ni borrar un registro.
 RNF-10,RNF,"Autenticar cada llamada a servicios externos, aplicar tiempos de espera y reintentos, registrar cada intercambio y no detener la venta si un servicio cae.",Must,RA2,"Con el servicio externo caído, la venta termina y el envío queda en cola."
 RNF-11,RNF,Soportar unos 1500 clientes diarios y picos de 300 ventas por hora entre las tres sucursales (valor propuesto).,Should,RA3,La prueba de estrés mantiene los tiempos de RNF-03.
 RNF-12,RNF,Incorporar una sucursal sin cambios de diseño y crecer 50 % en volumen ampliando recursos (valor propuesto).,Could,RA3,Una cuarta sucursal se configura sin modificar código.
